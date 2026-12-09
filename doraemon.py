@@ -1,0 +1,1 @@
+print("doraemon is a ai robot so does doraemon deserve rights?")
